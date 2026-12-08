@@ -5,3 +5,4 @@ __pycache__/
 benchmark/results_*.csv
 benchmark/run_full.log
 .DS_Store
+.DS_Store
